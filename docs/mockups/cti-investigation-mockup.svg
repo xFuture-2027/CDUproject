@@ -1,0 +1,78 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="1024" fill="#E9EEF3"/>
+  <rect width="1440" height="1024" fill="url(#bg)"/>
+  <rect x="36" y="28" width="1368" height="76" rx="22" fill="rgba(255,255,255,0.84)"/>
+  <text x="68" y="58" fill="#8B5E34" font-family="Arial" font-size="16" font-weight="700">INVESTIGATION WORKSPACE</text>
+  <text x="68" y="88" fill="#102033" font-family="Arial" font-size="30" font-weight="700">Threat analysis and triage</text>
+
+  <rect x="36" y="126" width="380" height="862" rx="30" fill="rgba(255,255,255,0.88)"/>
+  <text x="68" y="172" fill="#8B5E34" font-family="Arial" font-size="16" font-weight="700">THREAT QUEUE</text>
+  <text x="68" y="208" fill="#102033" font-family="Arial" font-size="24" font-weight="700">Priority items</text>
+  <rect x="68" y="238" width="316" height="138" rx="22" fill="#F7F9FC"/>
+  <text x="90" y="274" fill="#102033" font-family="Arial" font-size="18" font-weight="700">VPN ransomware on universities</text>
+  <rect x="90" y="290" width="92" height="28" rx="14" fill="#FDE5D3"/>
+  <text x="120" y="308" fill="#9A3412" font-family="Arial" font-size="12" font-weight="700">HIGH</text>
+  <text x="90" y="336" fill="#425266" font-family="Arial" font-size="15">Storm Atlas   185.44.77.19</text>
+  <text x="90" y="362" fill="#425266" font-family="Arial" font-size="15">Status: Investigating</text>
+
+  <rect x="68" y="394" width="316" height="138" rx="22" fill="#F7F9FC"/>
+  <text x="90" y="430" fill="#102033" font-family="Arial" font-size="18" font-weight="700">FrostErase destructive activity</text>
+  <rect x="90" y="446" width="104" height="28" rx="14" fill="#FDE0E0"/>
+  <text x="114" y="464" fill="#991B1B" font-family="Arial" font-size="12" font-weight="700">CRITICAL</text>
+  <text x="90" y="492" fill="#425266" font-family="Arial" font-size="15">Energy   91.240.118.12</text>
+  <text x="90" y="518" fill="#425266" font-family="Arial" font-size="15">Status: New</text>
+
+  <rect x="440" y="126" width="580" height="430" rx="30" fill="#102033"/>
+  <text x="476" y="170" fill="#FFBF69" font-family="Arial" font-size="16" font-weight="700">SELECTED THREAT</text>
+  <text x="476" y="214" fill="#FFFFFF" font-family="Arial" font-size="34" font-weight="700">Ransomware exploiting public VPN appliances</text>
+  <text x="476" y="254" fill="#D8E3ED" font-family="Arial" font-size="18">Education sector campaign with credential access, lateral movement,</text>
+  <text x="476" y="280" fill="#D8E3ED" font-family="Arial" font-size="18">data exfiltration, and encryption risk.</text>
+
+  <rect x="476" y="320" width="148" height="34" rx="17" fill="#2B425B"/>
+  <text x="518" y="342" fill="#FFFFFF" font-family="Arial" font-size="14" font-weight="700">Storm Atlas</text>
+  <rect x="636" y="320" width="124" height="34" rx="17" fill="#2B425B"/>
+  <text x="675" y="342" fill="#FFFFFF" font-family="Arial" font-size="14" font-weight="700">Ransomware</text>
+  <rect x="772" y="320" width="126" height="34" rx="17" fill="#2B425B"/>
+  <text x="811" y="342" fill="#FFFFFF" font-family="Arial" font-size="14" font-weight="700">Australia</text>
+
+  <text x="476" y="404" fill="#FFBF69" font-family="Arial" font-size="14" font-weight="700">OBSERVED IOCS</text>
+  <text x="476" y="434" fill="#FFFFFF" font-family="Arial" font-size="18">- CVE-2024-21412</text>
+  <text x="476" y="462" fill="#FFFFFF" font-family="Arial" font-size="18">- 185.44.77.19</text>
+  <text x="476" y="490" fill="#FFFFFF" font-family="Arial" font-size="18">- auth-reset-support.net</text>
+
+  <rect x="1044" y="126" width="360" height="430" rx="30" fill="rgba(255,255,255,0.88)"/>
+  <text x="1076" y="170" fill="#8B5E34" font-family="Arial" font-size="16" font-weight="700">WORKFLOW</text>
+  <text x="1076" y="206" fill="#102033" font-family="Arial" font-size="24" font-weight="700">Triage controls</text>
+  <rect x="1076" y="238" width="296" height="66" rx="20" fill="#F7F9FC"/>
+  <text x="1096" y="266" fill="#425266" font-family="Arial" font-size="14">Current status</text>
+  <text x="1096" y="290" fill="#102033" font-family="Arial" font-size="18" font-weight="700">Investigating</text>
+  <rect x="1076" y="322" width="296" height="66" rx="20" fill="#F7F9FC"/>
+  <text x="1096" y="350" fill="#425266" font-family="Arial" font-size="14">Recommended action</text>
+  <text x="1096" y="374" fill="#102033" font-family="Arial" font-size="18" font-weight="700">Isolate impacted VPN hosts</text>
+  <rect x="1076" y="406" width="296" height="118" rx="20" fill="#F7F9FC"/>
+  <text x="1096" y="434" fill="#425266" font-family="Arial" font-size="14">Analyst notes</text>
+  <text x="1096" y="462" fill="#102033" font-family="Arial" font-size="16">- Validate login anomalies</text>
+  <text x="1096" y="488" fill="#102033" font-family="Arial" font-size="16">- Hunt for lateral movement traces</text>
+
+  <rect x="440" y="580" width="964" height="408" rx="30" fill="rgba(255,255,255,0.88)"/>
+  <text x="476" y="626" fill="#8B5E34" font-family="Arial" font-size="16" font-weight="700">TIMELINE AND EVIDENCE</text>
+  <text x="476" y="662" fill="#102033" font-family="Arial" font-size="24" font-weight="700">Investigation history</text>
+
+  <line x1="520" y1="720" x2="520" y2="924" stroke="#B5C2D0" stroke-width="4"/>
+  <circle cx="520" cy="738" r="10" fill="#FF9F1C"/>
+  <circle cx="520" cy="812" r="10" fill="#118AB2"/>
+  <circle cx="520" cy="886" r="10" fill="#34D399"/>
+  <text x="556" y="744" fill="#102033" font-family="Arial" font-size="18" font-weight="700">Threat item ingested from security report</text>
+  <text x="556" y="770" fill="#425266" font-family="Arial" font-size="15">IOC extraction and tactic mapping completed</text>
+  <text x="556" y="818" fill="#102033" font-family="Arial" font-size="18" font-weight="700">Alert raised to analyst dashboard</text>
+  <text x="556" y="844" fill="#425266" font-family="Arial" font-size="15">Severity high, confidence 0.90</text>
+  <text x="556" y="892" fill="#102033" font-family="Arial" font-size="18" font-weight="700">Containment task assigned</text>
+  <text x="556" y="918" fill="#425266" font-family="Arial" font-size="15">Next action: verify backup readiness and user impact</text>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4EFE6"/>
+      <stop offset="1" stop-color="#E8EDF2"/>
+    </linearGradient>
+  </defs>
+</svg>

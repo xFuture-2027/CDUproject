@@ -1,0 +1,91 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="1024" fill="#E8EDF2"/>
+  <rect width="1440" height="1024" fill="url(#bg)"/>
+  <rect x="40" y="32" width="1360" height="80" rx="24" fill="rgba(255,255,255,0.82)"/>
+  <text x="76" y="70" fill="#8B5E34" font-family="Arial" font-size="16" font-weight="700">CYBER THREAT INTELLIGENCE PLATFORM</text>
+  <text x="76" y="96" fill="#102033" font-family="Arial" font-size="34" font-weight="700">Live CTI Dashboard</text>
+  <rect x="1110" y="52" width="120" height="40" rx="14" fill="#102033"/>
+  <text x="1148" y="78" fill="#FFFFFF" font-family="Arial" font-size="16" font-weight="700">Refresh</text>
+  <rect x="1246" y="52" width="112" height="40" rx="14" fill="#118AB2"/>
+  <text x="1271" y="78" fill="#FFFFFF" font-family="Arial" font-size="16" font-weight="700">Export</text>
+
+  <rect x="40" y="136" width="872" height="210" rx="32" fill="#102033"/>
+  <text x="76" y="182" fill="#FFBF69" font-family="Arial" font-size="16" font-weight="700">ANALYST OVERVIEW</text>
+  <text x="76" y="232" fill="#FFFFFF" font-family="Arial" font-size="54" font-weight="700">Track emerging threats</text>
+  <text x="76" y="286" fill="#D8E3ED" font-family="Arial" font-size="22">Aggregate signals, score severity, hunt indicators, and coordinate response.</text>
+
+  <rect x="940" y="136" width="460" height="210" rx="32" fill="rgba(255,255,255,0.86)"/>
+  <text x="972" y="182" fill="#8B5E34" font-family="Arial" font-size="16" font-weight="700">LIVE SIGNAL MIX</text>
+  <text x="972" y="218" fill="#102033" font-family="Arial" font-size="24" font-weight="700">Source distribution</text>
+  <text x="972" y="258" fill="#425266" font-family="Arial" font-size="16">Security reports</text>
+  <rect x="972" y="270" width="360" height="12" rx="6" fill="#D5DEE7"/>
+  <rect x="972" y="270" width="260" height="12" rx="6" fill="#FF9F1C"/>
+  <text x="1338" y="281" fill="#102033" font-family="Arial" font-size="14">2</text>
+  <text x="972" y="308" fill="#425266" font-family="Arial" font-size="16">News and social</text>
+  <rect x="972" y="320" width="360" height="12" rx="6" fill="#D5DEE7"/>
+  <rect x="972" y="320" width="210" height="12" rx="6" fill="#118AB2"/>
+  <text x="1338" y="331" fill="#102033" font-family="Arial" font-size="14">2</text>
+
+  <rect x="40" y="370" width="325" height="126" rx="28" fill="rgba(255,255,255,0.86)"/>
+  <rect x="385" y="370" width="325" height="126" rx="28" fill="rgba(255,255,255,0.86)"/>
+  <rect x="730" y="370" width="325" height="126" rx="28" fill="rgba(255,255,255,0.86)"/>
+  <rect x="1075" y="370" width="325" height="126" rx="28" fill="rgba(255,255,255,0.86)"/>
+  <text x="72" y="410" fill="#425266" font-family="Arial" font-size="16">Threats Indexed</text>
+  <text x="72" y="460" fill="#102033" font-family="Arial" font-size="44" font-weight="700">6</text>
+  <text x="417" y="410" fill="#425266" font-family="Arial" font-size="16">Active Alerts</text>
+  <text x="417" y="460" fill="#102033" font-family="Arial" font-size="44" font-weight="700">3</text>
+  <text x="762" y="410" fill="#425266" font-family="Arial" font-size="16">Average Risk</text>
+  <text x="762" y="460" fill="#102033" font-family="Arial" font-size="44" font-weight="700">63%</text>
+  <text x="1107" y="410" fill="#425266" font-family="Arial" font-size="16">High Severity</text>
+  <text x="1107" y="460" fill="#102033" font-family="Arial" font-size="44" font-weight="700">3</text>
+
+  <rect x="40" y="520" width="860" height="448" rx="32" fill="rgba(255,255,255,0.86)"/>
+  <text x="76" y="566" fill="#8B5E34" font-family="Arial" font-size="16" font-weight="700">DATA COLLECTION AND ANALYSIS</text>
+  <text x="76" y="604" fill="#102033" font-family="Arial" font-size="28" font-weight="700">Threat intelligence feed</text>
+  <rect x="566" y="552" width="180" height="44" rx="14" fill="#F7F9FC"/>
+  <rect x="758" y="552" width="132" height="44" rx="14" fill="#F7F9FC"/>
+  <text x="590" y="579" fill="#68788C" font-family="Arial" font-size="16">Search actor or IOC</text>
+  <text x="790" y="579" fill="#68788C" font-family="Arial" font-size="16">All severity</text>
+
+  <rect x="76" y="632" width="788" height="136" rx="24" fill="#F7F9FC"/>
+  <text x="104" y="672" fill="#102033" font-family="Arial" font-size="22" font-weight="700">Ransomware operators exploit public-facing VPN appliances</text>
+  <rect x="706" y="646" width="110" height="30" rx="15" fill="#FDE5D3"/>
+  <text x="741" y="666" fill="#9A3412" font-family="Arial" font-size="14" font-weight="700">HIGH</text>
+  <text x="104" y="712" fill="#425266" font-family="Arial" font-size="16">Open Security Bulletin   security_report   Australia   2h ago</text>
+  <rect x="692" y="698" width="92" height="44" rx="22" fill="#102033"/>
+  <text x="720" y="726" fill="#FFFFFF" font-family="Arial" font-size="20" font-weight="700">75</text>
+
+  <rect x="76" y="786" width="788" height="136" rx="24" fill="#F7F9FC"/>
+  <text x="104" y="826" fill="#102033" font-family="Arial" font-size="22" font-weight="700">Social chatter flags destructive wiper malware in infrastructure</text>
+  <rect x="692" y="800" width="108" height="30" rx="15" fill="#FDE0E0"/>
+  <text x="717" y="820" fill="#991B1B" font-family="Arial" font-size="14" font-weight="700">CRITICAL</text>
+  <text x="104" y="866" fill="#425266" font-family="Arial" font-size="16">X Stream Monitor   social_media   North America   10h ago</text>
+  <rect x="692" y="852" width="92" height="44" rx="22" fill="#102033"/>
+  <text x="718" y="880" fill="#FFFFFF" font-family="Arial" font-size="20" font-weight="700">85</text>
+
+  <rect x="924" y="520" width="476" height="212" rx="32" fill="rgba(255,255,255,0.86)"/>
+  <text x="956" y="566" fill="#8B5E34" font-family="Arial" font-size="16" font-weight="700">ALERTING</text>
+  <text x="956" y="604" fill="#102033" font-family="Arial" font-size="28" font-weight="700">Recent urgent intelligence</text>
+  <rect x="956" y="632" width="412" height="72" rx="22" fill="#F7F9FC"/>
+  <rect x="976" y="648" width="78" height="24" rx="12" fill="#FDE0E0"/>
+  <text x="994" y="664" fill="#991B1B" font-family="Arial" font-size="12" font-weight="700">CRITICAL</text>
+  <text x="1068" y="664" fill="#102033" font-family="Arial" font-size="16" font-weight="700">FrostErase wiper affecting energy providers</text>
+  <rect x="956" y="716" width="412" height="72" rx="22" fill="#F7F9FC"/>
+  <rect x="976" y="732" width="60" height="24" rx="12" fill="#FDE5D3"/>
+  <text x="992" y="748" fill="#9A3412" font-family="Arial" font-size="12" font-weight="700">HIGH</text>
+  <text x="1050" y="748" fill="#102033" font-family="Arial" font-size="16" font-weight="700">Browser zero-day delivering SilentHarvest</text>
+
+  <rect x="924" y="756" width="476" height="212" rx="32" fill="rgba(255,255,255,0.86)"/>
+  <text x="956" y="802" fill="#8B5E34" font-family="Arial" font-size="16" font-weight="700">HUNTING AND COMPLIANCE</text>
+  <text x="956" y="840" fill="#102033" font-family="Arial" font-size="28" font-weight="700">Suggested next actions</text>
+  <text x="956" y="886" fill="#425266" font-family="Arial" font-size="18">- Hunt for ransomware movement across VPN entry points</text>
+  <text x="956" y="918" fill="#425266" font-family="Arial" font-size="18">- Push IOC sets to SIEM, EDR, and email gateway</text>
+  <text x="956" y="950" fill="#425266" font-family="Arial" font-size="18">- Review NIST, ISO 27001, GDPR mapping impacts</text>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4EFE6"/>
+      <stop offset="1" stop-color="#E8EDF2"/>
+    </linearGradient>
+  </defs>
+</svg>
